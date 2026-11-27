@@ -1,0 +1,9 @@
+target/
+data/
+*.class
+.idea/
+*.iml
+.vscode/
+dependency-reduced-pom.xml
+results/*
+!results/README.md
